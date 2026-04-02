@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-charcoal: #121212;
+  --color-bone: #E8E4D9;
+  --color-slate: #334155;
+  --color-blue-gray: #64748B;
+  --color-sand: #D1C7B7;
+  
+  --color-brand-black: #121212;
+  --color-brand-white: #E8E4D9;
+  --color-brand-accent: #D1C7B7;
+  --color-brand-muted: #64748B;
+  --color-brand-border: rgba(232, 228, 217, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-charcoal text-bone font-sans antialiased selection:bg-bone selection:text-charcoal;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans tracking-tight;
+  }
+}
+
+.glass {
+  @apply bg-charcoal/80 backdrop-blur-md border-b border-brand-border;
+}
+
+.text-muted {
+  @apply text-blue-gray;
+}
+
+.btn-minimal {
+  @apply px-6 py-2.5 border border-brand-border hover:border-bone transition-all duration-500 text-xs font-bold lowercase tracking-widest rounded-none;
+}
+
+.btn-primary-minimal {
+  @apply px-6 py-2.5 bg-bone text-charcoal hover:bg-sand transition-all duration-500 text-xs font-bold lowercase tracking-widest rounded-none;
+}
+
+.section-padding {
+  @apply py-24 md:py-40 px-6 md:px-12;
+}
+
+.card-honed {
+  @apply p-12 border border-brand-border hover:border-bone/20 transition-all duration-500 bg-white/[0.01];
+}
+
+/* Aesthetic background for desktop */
+.bg-aesthetic {
+  background: radial-gradient(circle at 50% -20%, #1e293b 0%, #121212 70%);
+}
+
+.bg-aesthetic-alt {
+  background: radial-gradient(circle at 0% 100%, #1e293b 0%, #121212 50%);
+}
